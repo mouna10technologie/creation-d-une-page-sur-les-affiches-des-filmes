@@ -1,0 +1,19 @@
+.le_h1{
+
+    margin-top: 150px;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 0 8rem;
+    text-shadow:2px 3px 3px red;
+}
+
+.image_logo{
+
+margin-top: 200px;
+box-shadow: 3px 2px 3px 4px rgba(0,0,0,0.4);
+transition: 2s;
+}
+.image_logo:hover
+{
+    transform:translate(20px ,30px);
+}

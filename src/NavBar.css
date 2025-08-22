@@ -1,0 +1,22 @@
+.div_globale{
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+   
+    
+
+}
+.image_navbar{
+border-radius: 10px;
+box-shadow: 3px 2px 2px 3px rgba(0,0,0,0.4);
+
+}
+
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    align-items: center;
+    gap: 4rem;
+}
